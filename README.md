@@ -13,6 +13,11 @@ I would like to update every project on a weekly to eventually daily basis. Let'
     REQUIREMENTS_FILE=dev-requirements.txt
     ```
 
+   Optional `.env` variables:
+   - `RUN_GIT_PULL` (default: `True`): whether to run `git pull` before updating dependencies.
+   - `MAX_WORKERS` (default: CPU count, capped at the number of projects): number of projects to update in parallel.
+   - `LOG_LEVEL` (default: `INFO`): set to `DEBUG` for verbose per-step logging.
+
 ## How to run
 ```
 # first run
